@@ -8,6 +8,7 @@ async function sendEmailNotification(ticketId: string, companyId: string) {
   return new Promise((resolve) => {
     console.log(`Enviando notificación urgente para el ticket ${ticketId}...`)
     // Falta: resolve() o hay un error de lógica
+    resolve([ticketId, companyId]);
   })
 }
 
